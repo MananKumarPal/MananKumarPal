@@ -10,6 +10,26 @@ healthcare, mobility, marketplaces, events, social and edtech.
 Most of that work lives in **private client repositories**, so what's public here is a
 fraction of it. The stats below count private contributions.
 
+## 🚀 Shipped
+
+**Outstation cab-driver platform** — built solo from zero to production
+`100K+ Play Store downloads` · `4.86K reviews` · `99.5%+ crash-free` · Flutter · Node.js · Firebase · GCP
+
+**Real-time messaging service** — WebSockets with Redis pub/sub fan-out
+`500+ concurrent connections per service` · `p95 cut from 800ms → 220ms`
+
+**Zero-downtime database migration** — live PostgreSQL → MongoDB
+`dual writes through the transition` · `read-validation before cutover` · `no data loss`
+
+**Payments** — six gateways integrated server-side, plus in-house wallets
+`Razorpay` `Cashfree` `Paytm` `PayPal` `CCAvenue` `Stripe` · webhooks, refunds, reconciliation, recurring mandates
+
+**RAG document assistant** — retrieval-augmented question answering over a document corpus
+`chunking` · `embeddings` · `vector search` · `prompt templating` · evaluation harness scoring answers against a fixed question set
+
+**LLM features in shipped products** — conversational assistants, recommendations, search, speech-to-text, image generation
+`function and tool calling` · `grounding over private data` · OpenAI, Anthropic and Gemini APIs
+
 ## 💻 Tech Stack
 
 **Backend**
@@ -43,4 +63,3 @@ fraction of it. The stats below count private contributions.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=plastic&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kumar-manan)
 [![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=plastic&logo=firefox&logoColor=white)](https://manan-kumar.web.app/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=plastic&logo=gmail&logoColor=white)](mailto:manankumar1702@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=plastic&logo=Instagram&logoColor=white)](https://instagram.com/ugh.manan)
